@@ -8,7 +8,7 @@ using System.Text;
 using System;
 using Vintagestory.API.Config;
 
-namespace ModTemplate.Patches
+namespace QuenchDebuff.Patches
 {
 
     [HarmonyPatch(typeof(CollectibleBehaviorQuenchable), "GetHeldItemInfo")]
@@ -16,10 +16,10 @@ namespace ModTemplate.Patches
     {
         public static void Postfix(ItemSlot inSlot, StringBuilder dsc, IWorldAccessor world, bool withDebugInfo)
         {
-            if (!dsc.ToString().Contains(Lang.Get("mymodid:quenchable-cracked")) && inSlot.Itemstack.Attributes.HasAttribute("broken"))
+            if (!dsc.ToString().Contains(Lang.Get("quenchdebuff:quenchable-cracked")) && inSlot.Itemstack.Attributes.HasAttribute("broken"))
             {
                 dsc.Append("<font color=\"#bb0000\">");
-                dsc.Append(Lang.Get("mymodid:quenchable-cracked"));
+                dsc.Append(Lang.Get("quenchdebuff:quenchable-cracked"));
                 dsc.AppendLine("</font>");
             }
         }

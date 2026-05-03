@@ -4,9 +4,9 @@ using Vintagestory.API.Config;
 using Vintagestory.API.Server;
 using HarmonyLib;
 
-namespace ModTemplate
+namespace QuenchDebuff
 {
-    public class ModTemplateModSystem : ModSystem
+    public class ModQuenchDebuffModSystem : ModSystem
     {
         Harmony harmony;
         // Called on server and client

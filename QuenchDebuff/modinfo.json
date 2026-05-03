@@ -1,0 +1,13 @@
+{
+    "type": "code",
+    "modid": "quenchdebuff",
+    "name": "Quench Debuff instead of Break",
+    "authors": [
+        "Gabireu Gabiru"
+    ],
+    "description": "Instead of an item shattering after failed quenching it will get an debuff based on the amount of times it was quenched",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.22.1"
+    }
+}
